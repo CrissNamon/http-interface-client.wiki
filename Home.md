@@ -1,4 +1,6 @@
 Read about client creation steps:
+- [Base URL](https://github.com/CrissNamon/http-interface-client/wiki/Base-url)
+- [Global headers](https://github.com/CrissNamon/http-interface-client/wiki/Global-header)
 - [Method annotations](https://github.com/CrissNamon/http-interface-client/wiki/Method-annotations)
 - [Parameter annotations](https://github.com/CrissNamon/http-interface-client/wiki/Method-parameters)
 
