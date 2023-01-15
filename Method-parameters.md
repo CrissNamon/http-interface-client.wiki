@@ -48,3 +48,29 @@ public interface BookClient {
 ``getBook(Integer id)`` will make GET request to ``BASE_URL/book`` with ``id: {id}`` header.
 
 Example: ``getBook(5)`` will make GET request to ``BASE_URL/book`` with ``id: 5`` header.
+
+# Body
+
+## About
+You can add body to requests with ``@Body`` annotation. It has no properties. ``BodyEncoder`` will be used to encode parameter value to String for request.
+
+## Example
+```java
+public class Book {
+    private final String title;
+
+    public Book(String title) {
+      this.title = title;
+    }
+}
+
+public interface BookClient {
+    @POST("/book")
+    void createBook(@Body Book newBook);
+}
+```
+
+```java
+Book newBook = new Book("The peripheral");
+createBook(newBook); // Will make POST request to BASE_URL/book with body: {"title": "The peripheral"}
+```
