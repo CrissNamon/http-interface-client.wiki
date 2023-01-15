@@ -1,0 +1,1 @@
+Interface methods must be annotated to work as Http requests
