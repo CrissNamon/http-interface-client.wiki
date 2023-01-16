@@ -29,3 +29,9 @@ public interface BookClient {
 }
 
 ```
+
+Every annotation has `contentType()` which configures `Content-Type` header. It has default value `APPLICATION_JSON` which corresponds to `application/json`. You can choose different values:
+- APPLICATION_JSON -> `application/json`,
+- TEXT_PLAIN -> `text/plain`,
+- MULTIPART -> `multipart/form-data`,
+- FORM_ENCODED -> `application/x-www-form-urlencoded`
