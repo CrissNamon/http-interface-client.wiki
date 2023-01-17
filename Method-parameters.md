@@ -88,7 +88,7 @@ bookClient.createBookFromForm("The peripheral"); // Will make POST request with 
 ```
 
 # Part
-`@Field` is used with `RequestContent.MULTIPART` to send body for `Content-Type: multipart/form-data`. It accepts only one property - name of this part in body. This type of body supports only types, that implement `MultipartData` interface. You can use default `MultipartFile` class to send file or create your own type to define serialization of content.
+`@Part` is used with `RequestContent.MULTIPART` to send body for `Content-Type: multipart/form-data`. It accepts only one property - name of this part in body. This type of body supports only types, that implement `MultipartData` interface. You can use default `MultipartFile` class to send file or create your own type to define serialization of content.
 
 ## Example
 ```java
