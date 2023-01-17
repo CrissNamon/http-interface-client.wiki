@@ -8,7 +8,7 @@ There 4 annotations for basic Http methods:
 - PUT
 - DELETE
 
-All annotations have only one property for url path.
+All annotations have one property required property `value()` for url path.
 
 ## Example
 
